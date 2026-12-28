@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henry Marques | Video editor for personal brands</title>
+<meta name="description" content="Henry Marques edits video and builds personal brands for founders, experts and creators. Remote, worldwide.">
+<meta property="og:title" content="Henry Marques | Video editor for personal brands">
+<meta property="og:description" content="You bring the raw. I build the brand.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://henry-marques-portfolio.vercel.app/">
+<meta property="og:image" content="https://henry-marques-portfolio.vercel.app/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6bbcff">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="icon" href="images/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">Henry Marques</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a class="btn" href="#contact">Book a call</a>
+  </nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="top">
+  <!-- HERO: left of the playhead = raw footage, right = finished edit -->
+  <section class="hero" id="hero">
+    <div class="layer raw" aria-hidden="true">
+      <p class="say a">You <br>bring <br>the raw.</p>
+      <p class="say b">I build <br>the <br>brand.</p>
+    </div>
+    <div class="layer cut">
+      <i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+      <h1><span class="say a">You <br>bring <br>the raw.</span> <span class="say b">I build <br>the <br>brand.</span></h1>
+    </div>
+    <div class="screen" id="screen">
+      <canvas id="view" width="440" height="780" role="img" aria-label="The same talking-head video, raw on the left and edited on the right"></canvas>
+      <video id="clip" src="video/before-after.mp4" poster="video/before-after-poster.webp" muted loop playsinline preload="auto" hidden></video>
+    </div>
+    <div class="playhead" id="playhead" role="slider" tabindex="0" aria-label="Compare raw footage with the finished edit" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><b></b></div>
+    <div class="foot">
+      <p>I'm Henry. I edit video and shape personal brands for founders, experts and creators.</p>
+      <p class="hint" id="hint">Drag the red line</p>
+      <div class="cta"><a class="btn" href="#contact">Book a call</a><a class="btn ghost" href="#work">See the work</a></div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="head">
+      <h2>Four channels, real numbers</h2>
+      <p>Made with the team at Conterine, where I led production.</p>
+    </div>
+    <div class="cases" id="cases"></div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="head">
+      <h2>One timeline, from idea to audience</h2>
+      <p>Take the full sequence or a single clip. Everything runs remotely.</p>
+    </div>
+    <div class="ruler" aria-hidden="true"></div>
+    <div class="tracks" id="tracks"></div>
+  </section>
+
+  <section class="words" aria-labelledby="words-h">
+    <h2 id="words-h">What clients say</h2>
+    <div class="chat">
+      <figure class="big"><blockquote>Wow the new edit is so much better. Proud of you guys! It's perfect.</blockquote>
+        <figcaption><img src="images/aliena-cai.webp" alt="" width="48" height="48"><span><b>Aliena Cai</b>CEO, Fast Track UX</span></figcaption></figure>
+      <figure><blockquote>Looking gooooood.</blockquote>
+        <figcaption><img src="images/micky-dollimore.webp" alt="" width="48" height="48"><span><b>Micky Dollimore</b>Real-estate web developer</span></figcaption></figure>
+      <figure><blockquote lang="vi">Hehe phải thế này chứ, that's what I expect á.</blockquote>
+        <figcaption><img src="images/vstn-podcast.webp" alt="" width="48" height="48"><span><b>Vì Sao Thế Nhỉ</b>Education podcast, Vietnam</span></figcaption></figure>
+      <figure><blockquote>Looking forward to seeing the edit. Will start planning another video soon.</blockquote>
+        <figcaption><img src="images/finn-dollimore.webp" alt="" width="48" height="48"><span><b>Finn Dollimore</b>Web designer</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img class="wide" src="images/about-henry.webp" alt="Henry talking with two people across a meeting table" width="1800" height="1200" loading="lazy">
+    <div class="bio">
+      <h2>I'm Henry Marques, also Lý Minh Phúc.</h2>
+      <p>At 17 I was leading production at Conterine, a startup production house, editing for podcasts, coaches and founders in Vietnam and abroad.</p>
+      <p>Now I work with brands directly. You talk to the person who makes the cut.</p>
+    </div>
+    <figure class="setup"><img src="images/about-working.webp" alt="Henry editing at his desk at night" width="1400" height="792" loading="lazy"><figcaption>My first editing setup</figcaption></figure>
+    <figure class="team"><img src="images/about-conterine.webp" alt="The Conterine team slide with four portraits, Henry third from the left" width="1300" height="732" loading="lazy"><figcaption>Conterine, the production house where I started</figcaption></figure>
+  </section>
+
+  <section class="contact" id="contact">
+    <i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+    <h2>Got footage?<br>Let's make it fly.</h2>
+    <p>Bring your channel to a free 45-minute call. We'll look at where it is and what to make next.</p>
+    <div class="cta">
+      <a class="btn" id="book" target="_blank" rel="noopener">Pick a time</a>
+      <a class="btn ghost" id="mail"></a>
+    </div>
+    <div class="calendar" id="calendar" hidden></div>
+    <footer>
+      <span>© 2026 Henry Marques</span>
+      <span><a href="https://www.instagram.com/henry.marq_ues/">Instagram</a><a href="https://www.linkedin.com/in/henry-marques-466853366/">LinkedIn</a><a href="https://www.facebook.com/ly.minh.phuc.293252/">Facebook</a></span>
+    </footer>
+  </section>
+</main>
+
+<dialog id="case" aria-labelledby="case-name">
+  <div class="bar"><p id="case-now"></p><button class="close" id="close" aria-label="Close case study">Close</button></div>
+  <div class="player" id="player"></div>
+  <div class="reel" id="reel"></div>
+  <div class="story">
+    <div><h2 id="case-name"></h2><p id="case-role"></p><ul id="case-results"></ul></div>
+    <div><h3>The problem</h3><p id="case-problem"></p></div>
+    <div><h3>What we did</h3><p id="case-fix"></p></div>
+  </div>
+  <div class="proof" id="case-process"></div>
+</dialog>
+
+<!-- "Our process" block inside Micky's case. For another client: copy this template, change the id, name it in their CASES block -->
+<template id="process-micky">
+  <div>
+    <h3>Our process</h3>
+    <p>Consulting on Micky's brand meant one board for every cut and cover. Follow the red line: one video went from 32 comments to 4, then to 1.</p>
+  </div>
+  <a class="board" href="images/micky-board.webp" target="_blank">
+    <img src="images/micky-board.webp" alt="Open the full review board: thumbnail drafts, video drafts and the number of comments on each" width="2349" height="1634">
+    <svg viewBox="0 0 2349 1634" aria-hidden="true">
+      <path pathLength="1" d="M1174 1114H689q-24 0-24-24V554q0-24 24-24H1852"/>
+      <g class="flag f1"><path d="M1088 1079h172v73l-86 45-86-45z"/><path class="say-icon" d="M1111 1115a22 22 0 1 1 11 19l-13 4 4-12a22 22 0 0 1-2-11z"/><text x="1167" y="1137">32</text></g>
+      <g class="flag f2"><path d="M767 1079h136v73l-68 45-68-45z"/><path class="say-icon" d="M790 1115a22 22 0 1 1 11 19l-13 4 4-12a22 22 0 0 1-2-11z"/><text x="846" y="1137">4</text></g>
+      <g class="flag f3"><path d="M1784 502h136v73l-68 45-68-45z"/><path class="say-icon" d="M1807 538a22 22 0 1 1 11 19l-13 4 4-12a22 22 0 0 1-2-11z"/><text x="1863" y="560">1</text></g>
+    </svg>
+  </a>
+</template>
+<script>
+// ═════════ Edit your links, case studies and services here ═════════
+
+// ───────── CONFIG: links ─────────
+const BOOKING_URL = 'https://calendly.com/phucly190/discoverycall';
+const EMAIL = 'henrymarques190@gmail.com';
+
+// ───────── CONFIG: case studies ─────────
+// Add a video: put { id, title } in a client's videos list. The cover goes in images/<id>.webp (images/tk-<id>.webp for TikTok)
+// Add a client: copy one block. Optional: "cover" (film-strip card), "process" (a small block in the case: the id of a <template> above)
+const CASES = [
+  {
+    name: 'Aliena Cai', role: 'CEO, Fast Track UX', stat: '+112%', label: 'overall performance',
+    results: ['+112% performance', '116.2K lifetime traffic', '+10% engagement rate'],
+    problem: 'Aliena already had a clear brand. New videos had to extend it, and still make technical lessons easy for beginners.',
+    fix: 'We took pacing, type and colour straight from her design system, then broke each lesson into clear visual steps.',
+    videos: [
+      { id: 'q0xzHj994VM', title: 'How top web design agencies build sites' },
+      { id: 'TIWCR3yd8R0', title: 'Figma component tutorial for beginners' },
+      { id: 'zDBxiZ8CbIU', title: 'How I got my 6-figure UX design job' },
+    ],
+  },
+  {
+    name: 'Micky Dollimore', role: 'Real-estate web developer', stat: '+183%', label: 'growth across platforms',
+    results: ['+183% growth across platforms', '$15,000 service value'],
+    problem: 'Micky needed to be seen as a consultant, not just another developer, and the channel had no visual system yet.',
+    fix: 'We designed one visual line for framing, colour and on-screen style, and let his own words and daily life carry the story.',
+    videos: [
+      { id: 'oEtHY9-EbNA', title: 'What is a tileset? Mapbox' },
+      { id: '8_dNmI8gyZQ', title: 'Day in the life of a nomadic software developer' },
+      { id: 'aPamySUEOhY', title: 'Thinking like a consultant, not a coder' },
+      { id: 'EX29qvXi2JU', title: 'Your real-estate website needs these 4 features' },
+      { id: 'W8ysGs3w0cI', title: 'An honest review of Subframe' },
+      { id: 'wbmKjBw-WKw', title: 'Beginners guide to Mapbox Studio' },
+      { id: 'rd61UBl0aSQ', title: '5 must-have real-estate map features' },
+    ],
+    process: 'process-micky',
+  },
+  {
+    name: 'Finn Dollimore', role: 'Web designer', stat: '+150%', label: 'growth in 2 months',
+    results: ['+150% growth in 2 months', '+40% retention', '2x watch time'],
+    problem: 'Finn knows his craft, but viewers were leaving within 30 seconds.',
+    fix: 'We changed the picture every 3 to 5 seconds, zoomed on key actions, added a progress bar and reset attention every 90 seconds.',
+    videos: [{ id: 'AFINAGPfgPM', title: 'How I use Figma components as a pro web designer' }],
+  },
+  {
+    name: 'Vì Sao Thế Nhỉ', role: 'Education podcast, Vietnam', stat: '9.2M', label: 'lifetime traffic',
+    results: ['9.2M lifetime traffic', '1.1M views on one short', 'Partners include Elsa Speak'],
+    problem: 'Shorts reward loud editing. This brand is calm, minimal and made for every age.',
+    fix: 'We kept one film-gate frame, one restrained palette and a slower pace, so each idea stays in focus.',
+    tiktok: 'visaothenhi',
+    cover: ['7458278819439463687', '7475731493659200769', '7493182808668556562'],
+    videos: [
+      { id: '7493911034080611602', title: 'Looking up at the flag' },
+      { id: '7474971296326044946', title: 'Children who were once outstanding' },
+      { id: '7458278819439463687', title: 'Some gaps need no filling' },
+      { id: '7475731493659200769', title: 'Passion is what feeds a person' },
+      { id: '7474219190350662920', title: 'Why we eat' },
+      { id: '7493182808668556562', title: 'Where does the bullet go?' },
+      { id: '7477947788685266192', title: 'Why talented people get stuck' },
+    ],
+  },
+];
+
+// ───────── CONFIG: services ─────────
+const SERVICES = [
+  { phase: 'Before the shoot', color: '#7cc4ff', clips: [
+    ['Channel strategy', 'A content roadmap built on your real audience data, in a direction that still feels like you.'],
+    ['Brand identity', 'One look, one voice and one story across YouTube, TikTok and Instagram.'],
+    ['Remote shoot guidance', 'I coach your framing, light and delivery over a call. You only need a camera.'],
+  ]},
+  { phase: 'The edit', color: '#ff7468', clips: [
+    ['Video editing', 'Story first, then pacing. Every cut has to earn the next second of attention.'],
+    ['Colour and sound', 'A consistent grade, clean voice and sound design that carries the emotion.'],
+    ['Motion graphics', 'Animation and annotation that explain the idea, in your brand style.'],
+  ]},
+  { phase: 'After upload', color: '#ffd84a', clips: [
+    ['Growth strategy', 'I read the numbers and adjust formats and schedule toward sales, leads or reputation.'],
+    ['Brand partnerships', 'Advice on deals that fit your image and pay what your channel is worth.'],
+    ['Titles, thumbnails and ads', 'Support on request, on top of the content system we build together.'],
+  ]},
+];
+
+{
+  const $ = id => document.getElementById(id);
+  const web = location.protocol.startsWith('http'); // false when the file is opened straight from disk
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const img = v => `images/${v.id.length > 15 ? 'tk-' : ''}${v.id}.webp`; // TikTok covers start with tk-
+
+  // nav
+  const nav = $('nav'), burger = $('burger');
+  const setMenu = open => { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.textContent = open ? 'Close' : 'Menu'; };
+  burger.onclick = () => setMenu(!nav.classList.contains('open'));
+  $('menu').onclick = e => e.target.closest('a') && setMenu(false);
+  const onScroll = () => nav.classList.toggle('solid', scrollY > 24);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // hero: one video holds raw (left half) and edit (right half); the canvas joins them at the playhead
+  const hero = $('hero'), screen = $('screen'), clip = $('clip'), head = $('playhead');
+  const cv = $('view'), ctx = cv.getContext('2d'), W = cv.width, H = cv.height;
+  const poster = new Image(); poster.onload = () => draw(); poster.src = clip.poster;
+  let x = 50, box = {}, onScreen = true, touched = false;
+  const measure = () => {
+    const h = hero.getBoundingClientRect(), s = screen.getBoundingClientRect();
+    box = { left: h.left, w: h.width, sl: s.left - h.left, sw: s.width };
+    hero.style.setProperty('--st', s.top - h.top + 'px'); hero.style.setProperty('--sh', s.height + 'px');
+    set(x);
+  };
+  const draw = () => {
+    const src = clip.readyState > 1 ? clip : poster.complete && poster.naturalWidth ? poster : null;
+    if (!src) return;
+    const p = Math.max(0, Math.min(W, ((x / 100 * box.w - box.sl) / box.sw) * W)) || 0;
+    if (p > 0) ctx.drawImage(src, 0, 0, p, H, 0, 0, p, H);
+    if (p < W) ctx.drawImage(src, W + p, 0, W - p, H, p, 0, W - p, H);
+  };
+  const set = v => {
+    const small = innerWidth <= 860;
+    const lo = small ? box.sl / box.w * 100 : 2, hi = small ? (box.sl + box.sw) / box.w * 100 : 98;
+    x = Math.max(lo, Math.min(hi, v));
+    hero.style.setProperty('--x', x + '%'); head.setAttribute('aria-valuenow', Math.round(x)); draw();
+  };
+  const loop = () => { if (!onScreen) return; draw(); requestAnimationFrame(loop); };
+  const take = () => { touched = true; hero.classList.add('used'); };
+  const at = e => set((e.clientX - box.left) / box.w * 100);
+  hero.addEventListener('pointerdown', e => {
+    if (e.button || e.target.closest('a')) return;
+    const touch = e.pointerType === 'touch';
+    if (touch && !e.target.closest('.screen,.playhead')) return;
+    // a finger has to move sideways first, so scrolling the page never moves the playhead
+    let on = !touch;
+    if (on) { take(); at(e); }
+    const move = m => {
+      const dx = Math.abs(m.clientX - e.clientX), dy = Math.abs(m.clientY - e.clientY);
+      if (!on && dx > 6 && dx > dy) { on = true; take(); }
+      if (on) at(m);
+    };
+    const end = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', end); removeEventListener('pointercancel', end); };
+    addEventListener('pointermove', move); addEventListener('pointerup', end); addEventListener('pointercancel', end);
+  });
+  head.addEventListener('keydown', e => {
+    const step = { ArrowLeft: -4, ArrowRight: 4, ArrowDown: -4, ArrowUp: 4, Home: -100, End: 100 }[e.key];
+    if (step) { e.preventDefault(); take(); set(x + step); }
+  });
+  const sized = new ResizeObserver(measure); sized.observe(hero); sized.observe(screen); measure();
+  if (calm) clip.addEventListener('loadeddata', draw);
+  else {
+    new IntersectionObserver(([e]) => { const was = onScreen; onScreen = e.isIntersecting; onScreen ? clip.play().catch(() => {}) : clip.pause(); if (onScreen && !was) loop(); }).observe(hero);
+    loop();
+    // opening move: everything starts raw, then the playhead sweeps back and "grades" the page
+    set(98); const t0 = performance.now() + 500;
+    const sweep = t => {
+      if (touched) return;
+      const k = Math.max(0, Math.min(1, (t - t0) / 1900)), e = k < .5 ? 8 * k ** 4 : 1 - ((-2 * k + 2) ** 4) / 2;
+      set(98 - 48 * e); if (k < 1) requestAnimationFrame(sweep);
+    };
+    requestAnimationFrame(sweep);
+  }
+
+  const count = c => c.videos.length < 2 ? 'Watch the video' : `Watch ${c.videos.length} ${c.tiktok ? 'shorts' : 'videos'}`;
+
+  // work cards; moving the mouse across a card skims through that client's videos
+  $('cases').innerHTML = CASES.map((c, i) => `
+    <button class="case" data-i="${i}">
+      <span class="frame ${!c.cover && c.videos.length > 1 ? 'skim' : ''}">${c.cover
+        ? `<span class="strip">${c.cover.map(id => `<img src="images/tk-${id}.webp" alt="" loading="lazy">`).join('')}</span>`
+        : c.videos.map((v, n) => `<img class="${n ? '' : 'on'}" src="${img(v)}" alt="" loading="lazy">`).join('') + '<i></i>'}</span>
+      <span class="cap"><strong>${c.stat}</strong><em>${c.label}</em><b>${c.name}</b><u>${count(c)}</u></span>
+    </button>`).join('');
+  document.querySelectorAll('.skim').forEach(f => {
+    const pics = [...f.querySelectorAll('img')], bar = f.querySelector('i');
+    const show = n => pics.forEach((p, k) => p.classList.toggle('on', k === n));
+    f.onpointermove = e => { if (e.pointerType !== 'mouse') return; const r = f.getBoundingClientRect(), k = Math.max(0, Math.min(.999, (e.clientX - r.left) / r.width)); show(Math.floor(k * pics.length)); bar.style.left = k * 100 + '%'; };
+    f.onpointerleave = () => show(0);
+  });
+
+  // case dialog
+  const dlg = $('case');
+  // TikTok's player talks through messages (developers.tiktok.com/doc/embed-player). It starts muted, so ask for sound
+  // once it plays; if the browser objects and pauses it, carry on muted. TikTok limits plays per domain and always
+  // refuses localhost: then show the cover and the link
+  const tiktok = (f, cover) => {
+    let asked = 0;
+    const say = type => f.contentWindow.postMessage({ type, 'x-tiktok-player': true }, 'https://www.tiktok.com');
+    addEventListener('message', function heard({ source, data }) {
+      if (!f.isConnected) return removeEventListener('message', heard);
+      if (source !== f.contentWindow || !data) return;
+      if (data.type === 'onPlayerError' && data.value?.errorCode !== 3002) return cover(); // 3002 only means: press play
+      if (data.type !== 'onStateChange') return;
+      if (data.value === 1 && !asked) { asked = Date.now(); say('unMute'); }
+      else if (data.value === 2 && Date.now() - asked < 1000) { asked = 1; say('mute'); say('play'); }
+    });
+  };
+  const play = (c, v) => {
+    const tk = !!c.tiktok, box = $('player');
+    box.className = 'player' + (tk ? ' tall' : '');
+    const cover = () => { // a picture with a link that opens the video in its own tab
+      const url = tk ? `https://www.tiktok.com/@${c.tiktok}/video/${v.id}` : `https://youtu.be/${v.id}`;
+      box.innerHTML = `<a href="${url}" target="_blank" rel="noopener"><img src="${img(v)}" alt=""><span class="btn ghost">Watch on ${tk ? 'TikTok' : 'YouTube'}</span></a>`;
+    };
+    if (!web) cover(); // the players only work on a real web address
+    else {
+      const f = document.createElement('iframe');
+      f.src = tk ? `https://www.tiktok.com/player/v1/${v.id}?autoplay=1&rel=0` : `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0`;
+      f.title = v.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      box.replaceChildren(f);
+      if (tk) tiktok(f, cover);
+    }
+    const n = c.videos.indexOf(v) + 1, of = document.createElement('span');
+    of.textContent = c.videos.length > 1 ? `${n} of ${c.videos.length} ` : '';
+    $('case-now').replaceChildren(of, v.title);
+    [...$('reel').children].forEach((b, n) => b.setAttribute('aria-pressed', c.videos[n] === v));
+  };
+  $('cases').onclick = e => {
+    const b = e.target.closest('.case'); if (!b) return;
+    const c = CASES[b.dataset.i];
+    $('case-name').textContent = c.name; $('case-role').textContent = c.role;
+    $('case-problem').textContent = c.problem; $('case-fix').textContent = c.fix;
+    $('case-results').innerHTML = c.results.map(r => `<li>${r}</li>`).join('');
+    const proof = $('case-process');
+    proof.replaceChildren(...(c.process ? [$(c.process).content.cloneNode(true)] : []));
+    const board = proof.querySelector('.board');
+    if (board && !calm) { // the red line is drawn once, when the board scrolls into view
+      board.classList.add('wait');
+      new IntersectionObserver(([e], o) => { if (e.isIntersecting) { board.classList.remove('wait'); o.disconnect(); } }, { root: dlg, threshold: .6 }).observe(board);
+    }
+    $('reel').innerHTML = c.videos.map(v => `<button><img src="${img(v)}" alt="">${v.title}</button>`).join('');
+    [...$('reel').children].forEach((r, n) => r.onclick = () => play(c, c.videos[n]));
+    play(c, c.videos[0]); dlg.showModal(); dlg.scrollTop = 0; document.documentElement.style.overflow = 'hidden';
+  };
+  $('close').onclick = () => dlg.close();
+  dlg.onclick = e => { if (e.target === dlg) dlg.close(); }; // keep the braces: returning false here would cancel every link in the case
+  dlg.onclose = () => { if (dlg.open) return; $('player').replaceChildren(); document.documentElement.style.overflow = ''; };
+
+  // services: one open clip per track
+  $('tracks').innerHTML = SERVICES.map((s, i) => `
+    <div class="track" style="--c:${s.color}"><h3>${s.phase}</h3>${s.clips.map(([t, d], n) => `
+      <button class="clip" aria-expanded="${n === 0}"><span>${t}</span><div><p>${d}</p></div></button>`).join('')}</div>`).join('');
+  $('tracks').onclick = e => {
+    const b = e.target.closest('.clip'); if (!b) return;
+    const open = b.getAttribute('aria-expanded') === 'true';
+    b.parentElement.querySelectorAll('.clip').forEach(k => k.setAttribute('aria-expanded', k === b && !open));
+  };
+
+  // contact: the calendar loads only when asked for, so the page stays fast
+  $('mail').href = 'mailto:' + EMAIL; $('mail').textContent = EMAIL;
+  $('book').href = BOOKING_URL;
+  $('book').onclick = e => {
+    if (innerWidth < 700 || !web || e.metaKey || e.ctrlKey) return; // phones open Calendly itself
+    e.preventDefault();
+    const cal = $('calendar');
+    if (cal.hidden) { cal.innerHTML = `<iframe src="${BOOKING_URL}?hide_gdpr_banner=1&embed_type=Inline&embed_domain=${location.hostname}" title="Pick a time with Henry"></iframe>`; cal.hidden = false; }
+    cal.scrollIntoView({ block: 'center' });
+  };
+}
+</script>
+</body>
+</html>
